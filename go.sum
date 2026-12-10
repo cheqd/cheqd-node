@@ -794,8 +794,8 @@ github.com/cheggaaa/pb v1.0.27/go.mod h1:pQciLPpbU0oxA0h+VJYYLxO+XeDQb5pZijXscXH
 github.com/chenzhuoyu/base64x v0.0.0-20211019084208-fb5309c8db06/go.mod h1:DH46F32mSOjUmXrMHnKwZdA8wcEefY7UVqBKYGjpdQY=
 github.com/chenzhuoyu/base64x v0.0.0-20221115062448-fe3a3abad311 h1:qSGYFH7+jGhDF8vLC+iwCD4WpbV1EBDSzWkJODFLams=
 github.com/chenzhuoyu/base64x v0.0.0-20221115062448-fe3a3abad311/go.mod h1:b583jCggY9gE99b6G5LEC39OIiVsWj+R97kbl5odCEk=
-github.com/cheqd/cosmos-sdk v0.50.14-height-mismatch-iavl.0.20250808071119-3b33570d853b h1:zvZCZPP1ebs9PSCDnt49nakH8E7k2b+7MSNsZGtxvpc=
-github.com/cheqd/cosmos-sdk v0.50.14-height-mismatch-iavl.0.20250808071119-3b33570d853b/go.mod h1:rPMofw6zpjUfnXUCzu0YD5+//9PDeBHMS/p9kZchUhQ=
+github.com/cheqd/cosmos-sdk v0.50.14-height-mismatch-iavl.0.20261207140021-985de420635c h1:hlNsIv1pNxqPOqeK4cpUsx79mjXvPN7Xr0ZSEGupH34=
+github.com/cheqd/cosmos-sdk v0.50.14-height-mismatch-iavl.0.20261207140021-985de420635c/go.mod h1:rPMofw6zpjUfnXUCzu0YD5+//9PDeBHMS/p9kZchUhQ=
 github.com/cheqd/cosmos-sdk/store v1.1.2-0.20250808071119-3b33570d853b h1:e1SWIyLsnFygPuTdJWoZ+zkszrB/Irh5sWqYCvdx3BM=
 github.com/cheqd/cosmos-sdk/store v1.1.2-0.20250808071119-3b33570d853b/go.mod h1:qSAHKgxM/BZkqYn+9HPAu+3PEkGsYENgYAS8OCAQ/0s=
 github.com/cheqd/fee-abstraction/v8 v8.0.3-uneven-heights-formula h1:nfTNtsD7qV8rJIlIx09dxyYE8lhAeQTz1umCT1bZWZ4=
